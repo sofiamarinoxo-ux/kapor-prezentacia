@@ -1,0 +1,51 @@
+PREZENTÁCIA: KAPOR A RYBY NAŠICH VÔD
+====================================
+
+Spustenie
+---------
+1. Rozbaľte zip (pravým tlačidlom > Extrahovať všetko). Nespúšťajte
+   prezentáciu priamo zo zipu.
+   Priečinky "media" a "fonts" musia zostať vedľa súboru index.html.
+2. Dvojklik na "Spustit prezentaciu.cmd". Prezentácia sa otvorí
+   v samostatnom okne Edge alebo Chrome na celú obrazovku.
+   (Alebo otvorte index.html v Chrome či Edge a stlačte F.)
+3. Ikona na ploche: pravým tlačidlom na "Spustit prezentaciu.cmd" >
+   Zobraziť ďalšie možnosti > Odoslať do > Pracovná plocha (vytvoriť
+   odkaz). Ikonu s kaprom nastavíte v Vlastnosti odkazu > Zmeniť ikonu
+   > súbor kapor.ico v tomto priečinku.
+Internet netreba, všetko je v priečinku.
+
+Ovládanie
+---------
+Ďalej:            šípka vpravo, medzerník, Enter, Page Down alebo klik myšou
+Späť:             šípka vľavo, Page Up alebo pravé tlačidlo myši
+Celá obrazovka:   F (znova F alebo Esc ju zruší)
+Poznámky:         N (otvorí okno s textom, čo povedať, a stopkami)
+Čierna obrazovka: B
+Prvý/posledný:    Home / End
+
+Funguje aj bežný prezentér (klikátko), ktorý posiela Page Down a Page Up.
+
+Poznámky pre rečníka
+--------------------
+Stlačte N. Otvorí sa nové okno s poznámkami. Presuňte ho na svoj notebook
+a prezentáciu nechajte na projektore (rozšírená obrazovka).
+Ak prehliadač okno zablokuje, povoľte vyskakovacie okná.
+Okno s poznámkami môže zostať aktívne: šípky fungujú aj v ňom.
+"(Klik.)" v poznámkach znamená, že na tom mieste treba kliknúť.
+
+Čo sa deje na klik
+------------------
+Slajd 3 (mapa sveta):   2 kliky - chov v rybníkoch, potom rozšírenie do sveta
+Slajd 4 (podoby):       1 klik  - ktorá ryba nie je kapor
+Slajd 5 (vek):          1 klik  - legenda o koi Hanako
+Slajd 6 (rekord):       1 klik  - porovnanie s kolesami auta
+Slajd 8 (potrava):      1 klik  - prikrmovanie v rybníku
+Slajd 10 (mýty):        4 kliky - po jednej odpovedi
+Slajd 11 (ukážka):      3 kliky - znaky sumca, kapra a jesetera
+Slajdy 13 - 15:         po jednom kliku sa odkryje meno ryby
+Slajd 16 (SK a ČR):     1 klik  - koľko kaprov dovážame
+Slajd 18 (Vianoce):     1 klik  - správna odpoveď
+Slajd 19 (vaňa):        posledný slajd, bez kliku
+
+Autori fotografií sú v súbore ZDROJE.txt.

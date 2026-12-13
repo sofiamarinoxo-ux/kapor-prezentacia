@@ -1,0 +1,35 @@
+ZDROJE FOTOGRAFIÍ A VIDEA
+=========================
+Všetky fotografie a video sú z Wikimedia Commons (commons.wikimedia.org)
+a sú pod voľnými licenciami. Licencie CC BY a CC BY-SA vyžadujú uviesť
+autora, preto tento súbor nechajte v priečinku spolu s prezentáciou.
+
+Video: kapry v akváriu ............ Naddoddr, CC0
+Mapa sveta ........................ NASA, voľné dielo
+Mapa Slovenska a Česka ............ Natural Earth, voľné dielo
+Kapor pod vodou ................... Sven Riewe, CC0
+Hlava kapra ....................... George Chernilevsky, CC BY-SA 4.0
+Kapor šupináč ..................... Dezidor, CC BY-SA 3.0
+Zrkadlový kapor ................... USFWS, voľné dielo
+Kapor lysec ....................... Orochimarant, CC BY-SA 4.0
+Kapry koi ......................... Bernard Spragg, CC0
+Dážďovka .......................... Donald Hobern, CC BY 2.0
+Slimák ............................ Peter Pfeiffer, CC BY-SA 4.0
+Mušle ............................. Holger Krisp, CC BY 4.0
+Vodné rastliny .................... Javier Martin, voľné dielo
+Kukurica .......................... Bill Carrier, CC BY 2.0
+Výlov rybníka Rožmberk ............ Přemysl Otakar, CC BY-SA 4.0
+Sumec (ukážka) .................... Bernard Dupont, CC BY-SA 2.0
+Sumec (dravce) .................... Emőke Dénes, CC BY-SA 4.0
+Jeseter ........................... Karelj, voľné dielo
+Šťuka ............................. Gilles San Martin, CC BY-SA 2.0
+Zubáč ............................. Emőke Dénes, CC BY-SA 4.0
+Pstruh dúhový ..................... Liquid Art, CC BY-SA 4.0
+Pstruh potočný .................... João Carrola, CC BY 3.0
+Lieň .............................. Bernard Dupont, CC BY-SA 2.0
+Karas striebristý ................. George Chernilevsky, CC BY-SA 3.0
+Amur biely ........................ Ryan Hagerty / USFWS, voľné dielo
+Tolstolobik ....................... USFWS, voľné dielo
+Vyprážané kaprové podkovy ......... Pohled 111, CC BY-SA 4.0
+
+Animácie (rybník, váha, vaňa, pstruhy) sú nakreslené priamo v prezentácii.
